@@ -19,5 +19,13 @@ The file stoc_mod.py is used for testing the entire system and outputs the desir
 
 For getting output data from individual functions, parallel_stoc.py does that for ccda, and Testing_R.py does that for Ccdr
 
+Version Requirements 
+numpy: 2.5.3
+matplotlib: 3.11.2
+pandas: 3.0.6
+scipy: 1.18.1
+
+Code was run on python 3.14.9
+
 
 
